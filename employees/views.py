@@ -12,4 +12,3 @@ def Service(request):
 
 def Contact(request):
     return HttpResponse("welcome to contact page")
-    
