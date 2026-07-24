@@ -19,8 +19,5 @@ from django.urls import path
 from employees.views import *
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('home/',Home),
-    path('about/',About),
-    path('service/',Service),
-    path('contact/',Contact)
+  
 ]
